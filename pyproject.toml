@@ -1,0 +1,20 @@
+[project]
+name = "bimanual-online-code"
+version = "0.1.0"
+description = "Analysis code for the bimanual online BCI and instructed delay task figures"
+requires-python = "==3.12.*"
+# Versions pinned to the conda environment the figures were produced with.
+dependencies = [
+    "numpy==1.26.4",
+    "scipy==1.16.2",
+    "polars==1.16.0",
+    "matplotlib==3.10.6",
+    "cmcrameri==1.9",
+    "scikit-learn==1.7.1",
+    "numba==0.62.1",
+    "numexpr==2.11.0",
+]
+
+# Scripts are run directly from this folder; it is not an installable package.
+[tool.uv]
+package = false
