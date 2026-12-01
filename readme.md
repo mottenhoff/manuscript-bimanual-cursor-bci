@@ -10,9 +10,12 @@ Includes a custom python implementation of dPCA. The custom implementation mirro
 Includes copy of simnets. For original repo, [see here](https://github.com/DonoghueLab/SIMNETS-Python).
 
 # To run
-`cd <this_directory>`\
+`git clone https://github.com/mottenhoff/manuscript-bimanual-cursor-bci.git`
+`cd into the cloned directory`
 `uv sync`\
-`uv run run_all.sh`\
+`uv run run_all.sh`
+
+* Tested on Ubuntu 2022 LTS, but should work on any system.
 
 Running the full code will take a long time due to the individual electrode decoding and chance level calculations in `plot_single_electrode_decoder.py`. These can be turned off or the number of repetitions can be reduced in the main function to reduce run time.
 
