@@ -13,7 +13,7 @@ Most human voluntary actions using the hands and arms involve simultaneous contr
 `git clone https://github.com/mottenhoff/manuscript-bimanual-cursor-bci.git`\
 `cd into the cloned directory`\
 `uv sync`\
-`uv run run_all.sh`
+`uv run ./run_all.sh`
 
 * Tested on Ubuntu 2022 LTS, but should work on any system.
 
